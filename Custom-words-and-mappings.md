@@ -20,7 +20,7 @@ Type the words, separated by commas or new lines: names, product names, terms fr
 - A word on the list can occasionally show up in a transcript although you didn't say it, because the model sees it as context.
 - The list is a hint, not a rule, and models follow it to different degrees. A name that sounds like a common one tends to keep the common spelling: OpenAI's **gpt-transcribe** writes *Marion* when it hears it, even with *Mareon* on the list (tested November 2026). For such a word, add a mapping `Marion` → `Mareon`.
 - The **on-device engine does not use custom words** (nor the style sentence). Use custom mappings with on-device transcription.
-- With **real-time transcription** on, the list is not sent either. Custom mappings still apply there.
+- With **real-time transcription** on, the list is not sent either. **Deepgram, AssemblyAI and ElevenLabs** don't receive it at all, and OpenRouter discards it (see [which provider can do what](Transcription-providers#which-provider-can-do-what)). Custom mappings still apply in all of these cases.
 
 ## Custom mappings
 

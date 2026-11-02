@@ -1,0 +1,108 @@
+Dictate does not run its own speech service. It sends your recording to a provider **you** choose: a cloud service with your own API key, [Dictate Cloud](Dictate-Cloud) (prepaid credit, no key), your own server, or the [on-device engine](On-device-transcription) that needs no internet at all. You pay the provider directly at its prices; several have free tiers.
+
+Everything is set up under **Settings → Dictate → AI providers**.
+
+<img src="images/providers/providers-screen.png" width="320" alt="The AI providers screen">
+
+## The AI providers screen
+
+**Active providers**
+
+- **Transcription**: the provider that turns your speech into text.
+- **Rewording**: the provider that runs your [prompts](Rewording-and-prompts). It can be a different service.
+
+**Configure providers** lists the providers you have set up, plus *On-device (offline)* and *Dictate Cloud*, which are always there. The small icons on the right show each provider's job: a **microphone** for transcription, a **robot** for rewording, a **detour arrow** for the fallback. Tap a provider to edit it; **Add a provider** shows all the others.
+
+**Network** holds the **Proxy** and the **Request timeout** (see [below](#network-settings)).
+
+## Choosing the transcription provider and a fallback
+
+<img src="images/providers/transcription-dialog.png" width="300" alt="The Transcription dialog"> <img src="images/providers/rewording-dialog.png" width="300" alt="The Rewording dialog">
+
+Tap **Transcription** to pick from the providers you have set up. Below the list is the **Fallback**:
+
+- **Fallback** names a second provider that takes over a dictation when your main provider **can't be reached**: you are offline, the server is down, or the address doesn't answer.
+- A provider that was reached but is slow or returns an error keeps the dictation. Sending the same audio somewhere else would mean paying twice.
+- With **On-device (offline)** as the fallback, the phone also takes over when the connection drops during the upload or the request times out. That makes dictation work in places with no signal at all.
+- While a fallback is set, Dictate gives the main provider only 4 seconds to answer the connection, so the switch is quick. A small **detour icon** in the Smartbar shows when the fallback is working.
+- When On-device is your main provider, there is nothing to fall back from, and the Fallback field is hidden.
+- The fallback covers dictations from the keyboard, long-form and the floating button. It does not cover [transcribing files](Transcribe-files) and the watch.
+
+**Rewording** picks the provider for prompts and auto-formatting. Only providers that can reword are listed.
+
+You can also switch the transcription provider from the keyboard: the Smartbar action **Transcription provider** (in the overflow menu, ⋯) opens the same list. **Settings → Keyboard → Spacebar label → Transcription provider** shows the active provider's name on the space bar.
+
+## Adding a provider
+
+<img src="images/providers/add-provider.png" width="320" alt="Add a provider">
+
+**Add a provider** lists every provider you haven't set up yet. Search by name, or filter with the chips:
+
+- **Transcription**, **Rewording**, **Real-time transcription**: what the provider can do.
+- **EU**: providers that keep data in the EU by default (Mistral AI, Scaleway, OVHcloud) or offer an EU region (OpenRouter, Soniox).
+
+At the bottom, **Add your own server** connects any OpenAI-compatible endpoint, for example a speech server on your own computer.
+
+## The provider settings
+
+<img src="images/providers/openai-dialog.png" width="320" alt="A provider's settings">
+
+Tap a provider to open its settings. Only the fields that apply to that provider are shown:
+
+| Field | What it does |
+|---|---|
+| **Key icon** (top right) | Opens the provider's own page for creating an API key. |
+| **Region** | Soniox (United States, European Union, Japan, India) and OpenRouter (Worldwide, European Union). A Soniox key belongs to its region: after switching, enter a key from that region. |
+| **Base URL** | For your own servers, Ollama, SiliconFlow and Azure. An address starting with `http://` shows a warning: the key and your recordings travel unencrypted. |
+| **API key** | The key from the provider. The eye icon shows it. |
+| **Test connection** | Checks the key and the address with one request. It does not test transcription. |
+| **Test transcription** | Sends a two-second test recording and shows what came back. This proves that dictation works; the provider bills this one tiny request. |
+| **Transcription model** | The speech model. Empty = the provider's default, which can change with app updates. The magnifier opens a list of the provider's models; you can also type any model name. |
+| **Real-time model** | The model for [real-time transcription](Realtime-and-live-preview). |
+| **Rewording model** | The text model for prompts. Empty = the provider's default. **Mistral AI, xAI, Together AI, DeepInfra, DeepSeek, Ollama and your own servers have no default here; choose a model for them.** |
+| **Single-call multimodal** | One audio-capable chat model transcribes and formats in a single request. Only for models that accept audio; a pure speech model fails with this switch on. |
+| **Wake up early** (own servers) | Pings the server as soon as a recording starts, so a sleeping machine has time to wake up. |
+| **Trust user certificates** | Trusts certificates you installed yourself, for servers behind a private certificate authority. |
+
+When a test fails, the message says what is wrong in plain words (wrong key, no quota, server unreachable…) followed by the provider's own error.
+
+## Which provider can do what
+
+| Provider | Transcription | Real-time | Rewording | Notes |
+|---|---|---|---|---|
+| **Dictate Cloud** | ✓ | – | ✓ | Prepaid credit instead of a key. See [Dictate Cloud](Dictate-Cloud). |
+| **OpenAI** | ✓ | ✓ | ✓ | |
+| **Groq** | ✓ | – | ✓ | Fast Whisper models. |
+| **OpenRouter** | ✓ | – | ✓ | Many models behind one key; EU region available. Ignores custom words. |
+| **Google Gemini** | ✓ | ✓ | ✓ | |
+| **Anthropic (Claude)** | – | – | ✓ | Rewording only. |
+| **Together AI**, **DeepInfra**, **DeepSeek** | – | – | ✓ | Rewording only; choose a model. |
+| **Mistral AI** | ✓ | – | ✓ | EU-hosted. Real-time is switched off. |
+| **Soniox** | ✓ | ✓ | – | Regions US, EU, Japan, India. |
+| **ElevenLabs Scribe** | ✓ | ✓ | – | |
+| **Deepgram** | ✓ | ✓ | – | |
+| **AssemblyAI** | ✓ | ✓ | – | |
+| **Azure Speech** | ✓ | – | – | MAI-Transcribe, only in six Azure regions (named in the dialog). |
+| **xAI (Grok)** | ✓ | ✓ | ✓ | |
+| **SiliconFlow** | ✓ | – | ✓ | Reachable from mainland China. |
+| **Scaleway**, **OVHcloud** | ✓ | – | ✓ | EU-hosted. Scaleway needs a payment method on file before it answers. |
+| **Ollama** | – | – | ✓ | Your own server; no key. Rewording only. |
+| **Your own server** | ✓ | optional | ✓ | Any OpenAI-compatible endpoint. |
+| **On-device (offline)** | ✓ | with live models | – | See [On-device transcription](On-device-transcription). |
+
+Custom words are used differently by each provider: Deepgram, AssemblyAI, ElevenLabs and the on-device engine ignore them, and OpenRouter discards them. See [Custom words & mappings](Custom-words-and-mappings).
+
+## Network settings
+
+| Setting | Default | What it does |
+|---|---|---|
+| **Proxy** | Off | Sends provider requests through an HTTP or SOCKS5 proxy (host, port, and for HTTP optionally a username and password). |
+| **Request timeout** | 120 s | How long a request may go without an answer (30 to 600 seconds). Raise it for a slow server of your own. Transcribing files always gets at least 5 minutes. |
+
+Failed requests are retried up to three times, three seconds apart, while the timeout allows. A refusal from the provider, such as a wrong key, is not retried.
+
+## Tips
+
+- **Test transcription** is the quickest way to know a new provider works for dictation.
+- If rewording fails with a provider that has no default rewording model, pick one in its **Rewording model** field.
+- To keep your recordings on the phone and still use AI prompts, combine **On-device** for transcription with any online provider for rewording.

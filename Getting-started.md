@@ -28,9 +28,9 @@ Tap **Grant microphone permission** and allow it (*While using the app*). Dictat
 
 If Android doesn't show the question any more (because you denied it before), allow the microphone in Android's settings: **Apps → Dictate → Permissions → Microphone**. Then close and reopen Dictate.
 
-### 4. Notifications (Android 13 and newer)
+### 4. Allow notifications (Android 13 and newer)
 
-Android asks whether Dictate may show notifications. They are used for crash reports and for progress, for example while a speech model downloads. Allowing and denying both continue.
+Android asks whether Dictate may show notifications. Dictate shows one while the floating button records, while a speech model downloads and while your watch dictates through the phone, and it opens a crash report if the app crashes. Allowing and denying both continue.
 
 ### 5. Choose how Dictate transcribes
 

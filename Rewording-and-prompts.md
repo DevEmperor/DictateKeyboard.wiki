@@ -223,7 +223,7 @@ About the **Default rewording instruction**: because it asks for an answer in th
 
 ### Which provider and model rewords
 
-The rewording provider is chosen under **Settings → Dictate → AI providers → Rewording**. Its model is set in that provider's settings, field **Rewording model**. If the field is empty, the provider's default model is used, where the provider has one. See [Transcription providers](Transcription-providers).
+The rewording provider is chosen under **Settings → Dictate → AI providers → Rewording**. Its model is set in that provider's settings, field **Rewording model**. If the field is empty, the provider's default model is used, where the provider has one; where it has none, Dictate says *Choose a rewording model for …* and sends nothing. See [Transcription providers](Transcription-providers).
 
 ---
 

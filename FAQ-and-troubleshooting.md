@@ -85,12 +85,24 @@ The provider refused the key.
 
 - Enter the key again; the key icon in the provider's settings opens the provider's key page. **Test connection** makes a real request to check it.
 - Keys belong to a region: an EU key from Soniox or OpenRouter only works with the EU region selected.
-- **OpenAI:** if your project only allows certain models, the key is refused for every other model. Allow the model in your OpenAI project's settings, or choose a model your project allows.
 - **You use on-device and still see this?** The live prompt chip and the command word send your words to the *rewording* provider, which has no key. Set one up, or switch off **Settings → Dictate → Rewording (AI) → Enable rewording**.
 
 ### "Quota or limit reached"
 
 You reached a limit of your provider account (free tier, credit, rate limit). Scaleway: a new account has no quota at all until a payment method is added.
+
+### "Model not available for this key"
+
+The key works, but the provider does not let it use that model. Two common reasons:
+
+- **An OpenAI project that only allows certain models.** OpenAI refuses every other model for the project's keys. Allow the model in your OpenAI project's settings (*Limits*), or choose a model the project allows in the provider's settings in Dictate.
+- **A model that no longer exists**, or a typo in the model name. Pick a current one with the magnifier next to the model field.
+
+The gear on the message opens the provider's settings.
+
+### "Choose a rewording model for …"
+
+The rewording provider has no default model of its own (Mistral AI, xAI, Together AI, DeepInfra, DeepSeek, Ollama, your own servers), and none is set. Pick one in that provider's **Rewording model** field; nothing is sent until then.
 
 ### "Transcription failed" or another message
 
@@ -198,7 +210,7 @@ Never post a backup publicly: with **API keys and passwords** ticked, it contain
 
 ### After restoring, my prompts appear twice
 
-**Merge** adds the prompts from the backup to the ones you have. Restoring the same backup twice gives you each prompt twice. Delete the duplicates, or restore the prompts with **Erase and overwrite**.
+That was an older version: **Merge** added the whole backup, so restoring it twice listed every prompt twice. Since the update after 6.4.0 it only adds what you don't have yet. Duplicates from before stay until you delete them; or restore the prompts once with **Erase and overwrite**.
 
 ### My settings were gone after a crash
 
@@ -227,6 +239,8 @@ Tap any message in the Smartbar to see **Error details** with the provider's ful
 | **No speech detected** | No speech was found; nothing was sent. | See [No speech detected](#no-speech-detected). |
 | **No API key set – configure it in the Dictate settings.** | The active provider has no key. | Add a key under **AI providers**. |
 | **Check your API key** | The provider refused the key. | See [Check your API key](#check-your-api-key). |
+| **Model not available for this key** | The key works, but may not use the model. | See [Model not available for this key](#model-not-available-for-this-key). |
+| **Choose a rewording model for …** | The rewording provider has no model set and no default. | Set its **Rewording model**. |
 | **Quota or limit reached** | A limit of your provider account. | Check your account at the provider. |
 | **Recording too long or too large** | Over the provider's upload limit. | **Save audio**, then use long-form. |
 | **Text too long to reword** | The text is over the rewording model's limit. | Reword shorter parts. |

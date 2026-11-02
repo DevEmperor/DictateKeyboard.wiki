@@ -18,7 +18,9 @@ Type the words, separated by commas or new lines: names, product names, terms fr
 - **Import** reads a text file with one word per line (or comma-separated). You can also add the imported words to your [personal dictionary](Typing-and-suggestions) for typing, which has no length limit.
 - **Export** saves the list as `dictate_words.txt`.
 - A word on the list can occasionally show up in a transcript although you didn't say it, because the model sees it as context.
+- The list is a hint, not a rule, and models follow it to different degrees. A name that sounds like a common one tends to keep the common spelling: OpenAI's **gpt-transcribe** writes *Marion* when it hears it, even with *Mareon* on the list (tested November 2026). For such a word, add a mapping `Marion` → `Mareon`.
 - The **on-device engine does not use custom words** (nor the style sentence). Use custom mappings with on-device transcription.
+- With **real-time transcription** on, the list is not sent either. Custom mappings still apply there.
 
 ## Custom mappings
 

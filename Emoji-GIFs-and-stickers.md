@@ -19,13 +19,13 @@ Open the emoji panel with the emoji key next to the space bar (or the **Emoji** 
 
 GIF search is provided by **KLIPY**, a free service. You need your own free key, which takes a minute:
 
-1. **Settings → Emojis, GIFs & Stickers → GIF search setup**, switch on **Enable GIF search**.
+1. Open **Settings → Emojis, GIFs & Stickers → GIF search setup**.
 2. Tap **Open KLIPY Partner Panel**, create a free account, and create an API key on the *API Keys* page.
 3. Paste the key into the field and save.
 
 Then tap **GIF** in the Smartbar: trending GIFs and your recent ones appear; tap the search field to search. Tap a GIF to insert it. If an app doesn't accept GIFs, it's copied to the clipboard instead.
 
-Your search terms only go to KLIPY while the GIF panel is open, never during dictation. **Safe search** (default *Strict*) filters the results.
+Your search terms only go to KLIPY while the GIF panel is open, never during dictation. **Safe search** (default *Strict*) filters the results. To stop GIF search without removing your key, switch off **Enable GIF search** in the same dialog: the panel then says *GIF search is turned off* and nothing is sent to KLIPY.
 
 ## Stickers
 
@@ -55,6 +55,6 @@ Tap **Sticker** in the Smartbar's ⋯ grid to open the panel. Tap a sticker to s
 | **Update emoji history** | on | Emojis picked from suggestions go into the history. |
 | **Show emoji name** | off | Shows the name next to suggested emojis. |
 | **Minimum query length** / **Maximum candidate count** | 3 / 5 | When suggestions start, and how many are shown. |
-| **GIF search setup** | off | Your KLIPY key, see above. |
+| **GIF search setup** | on, no key | Your KLIPY key and the **Enable GIF search** switch, see above. |
 | **Safe search** | Strict | Strict, Moderate, Light or Off. |
 | **Sticker folder** and the sticker rows | — | See above. |

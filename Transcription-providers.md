@@ -59,7 +59,7 @@ Tap a provider to open its settings. Only the fields that apply to that provider
 | **Test transcription** | Sends a two-second test recording and shows what came back. This proves that dictation works; the provider bills this one tiny request. |
 | **Transcription model** | The speech model. Empty = the provider's default, which can change with app updates. The magnifier opens a list of the provider's models; you can also type any model name. |
 | **Real-time model** | The model for [real-time transcription](Realtime-and-live-preview). |
-| **Rewording model** | The text model for prompts. Empty = the provider's default. **Mistral AI, xAI, Together AI, DeepInfra, DeepSeek, Ollama and your own servers have no default here; choose a model for them.** |
+| **Rewording model** | The text model for prompts. Empty = the provider's default. **Mistral AI, xAI, Together AI, DeepInfra, DeepSeek, Ollama and your own servers have no default here; choose a model for them.** The field says *required* for those, and a rewording without a model shows *Choose a rewording model for …* instead of being sent. |
 | **Single-call multimodal** | One audio-capable chat model transcribes and formats in a single request. Only for models that accept audio; a pure speech model fails with this switch on. |
 | **Wake up early** (own servers) | Pings the server as soon as a recording starts, so a sleeping machine has time to wake up. |
 | **Trust user certificates** | Trusts certificates you installed yourself, for servers behind a private certificate authority. |
@@ -96,7 +96,7 @@ Custom words are used differently by each provider: Deepgram, AssemblyAI, Eleven
 
 | Setting | Default | What it does |
 |---|---|---|
-| **Proxy** | Off | Sends provider requests through an HTTP or SOCKS5 proxy (host, port, and for HTTP optionally a username and password). |
+| **Proxy** | Off | Sends provider requests through an HTTP or SOCKS5 proxy (host, port, and for HTTP optionally a username and password): transcription, real-time streams, rewording, model lists and the connection test. |
 | **Request timeout** | 120 s | How long a request may go without an answer (30 to 600 seconds). Raise it for a slow server of your own. Transcribing files always gets at least 5 minutes. |
 
 Failed requests are retried up to three times, three seconds apart, while the timeout allows. A refusal from the provider, such as a wrong key, is not retried.
@@ -104,5 +104,6 @@ Failed requests are retried up to three times, three seconds apart, while the ti
 ## Tips
 
 - **Test transcription** is the quickest way to know a new provider works for dictation.
-- If rewording fails with a provider that has no default rewording model, pick one in its **Rewording model** field.
+- *Choose a rewording model for …* means the rewording provider has no default model of its own: pick one in its **Rewording model** field.
+- *Model not available for this key* means the key works but may not use that model, for example an OpenAI project that only allows certain models. Choose another model, or allow this one in the provider's project settings.
 - To keep your recordings on the phone and still use AI prompts, combine **On-device** for transcription with any online provider for rewording.

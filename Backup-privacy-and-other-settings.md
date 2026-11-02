@@ -51,8 +51,8 @@ Not in a backup: downloaded speech models, translation models and typing diction
 **Settings → Other → Restore data**
 
 1. Choose the **Restore mode**:
-   - **Merge with current data** (default): settings from the backup are applied; keys already on the phone stay wherever the backup has none. Prompts and history entries from the backup are **added** to yours, so restoring the same backup twice gives you duplicates. The dictionary only gains the words it doesn't have.
-   - **Erase and overwrite current data**: each ticked part is replaced by the backup's.
+   - **Merge with current data** (default): settings from the backup are applied; keys already on the phone stay wherever the backup has none. Prompts and history entries from the backup are **added** to yours, unless you already have them: restoring the same backup twice changes nothing the second time. The dictionary only gains the words it doesn't have.
+   - **Erase and overwrite current data**: each ticked part is replaced by the backup's; what you don't tick stays as it is.
 2. Tap **Select file** and pick the backup. Dictate shows when and with which version it was made. A note that it was made with another version is normal after an update.
 3. Choose **what to restore** and tap **Restore**.
 
@@ -60,7 +60,7 @@ If the backup was made without keys, restoring with **Erase and overwrite** remo
 
 ## Android's own backup
 
-Separately, Android's backup (to your Google account, or when you move to a new phone) includes Dictate's settings with your API keys, your imported layouts and themes, and your personal dictionary. Your dictation history, recordings and clipboard are never part of it. On Android 12 and newer, the Google-account backup only runs when it's end-to-end encrypted with your screen lock. For a complete copy, use **Back up data**.
+Separately, Android's backup (to your Google account, or when you move to a new phone) includes Dictate's settings with your API keys, your saved prompts, your imported layouts and themes, and your personal dictionary. Your dictation history, recordings and clipboard are never part of it. On Android 12 and newer, the Google-account backup only runs when it's end-to-end encrypted with your screen lock. For a complete copy, use **Back up data**.
 
 ## Privacy
 
@@ -98,7 +98,7 @@ Incognito mode turns on by itself when an app asks for it (private browser tabs,
 |---|---|
 | Microphone | Dictation. |
 | Internet | Your providers, downloads. |
-| Notifications | Crash reports and progress (model downloads, the floating button while it records). |
+| Notifications | While the floating button records, while a speech model downloads and while the watch dictates through the phone; and crash reports. |
 | Vibration | Haptic feedback. |
 | Bluetooth (Android 11 and older) | Recording through a headset. |
 | Google Play billing | Buying Dictate Cloud credit. |

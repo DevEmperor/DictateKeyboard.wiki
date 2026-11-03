@@ -219,6 +219,10 @@ See [Typing & suggestions](Typing-and-suggestions): **Auto-correct strength**, y
 
 Never post a backup publicly: with **API keys and passwords** ticked, it contains your keys in plain text. Untick it, or share through **Third-party app via share menu** (which unticks it for you). If a backup with keys has been shared, change the keys at the provider. See [Backup, privacy & other settings](Backup-privacy-and-other-settings#back-up-data).
 
+### I forgot the password of my backup
+
+Then that backup can't be restored. The password is the key to the file: Dictate doesn't keep it anywhere, and there is no way around it. Make a new backup from the phone that still has your settings, with a password you'll keep.
+
 ### After restoring, my prompts appear twice
 
 That was an older version: **Merge** added the whole backup, so restoring it twice listed every prompt twice. Since the update after 6.4.0 it only adds what you don't have yet. Duplicates from before stay until you delete them; or restore the prompts once with **Erase and overwrite**.

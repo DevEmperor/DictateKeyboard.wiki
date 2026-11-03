@@ -42,7 +42,11 @@ The settings app is fully translated into 20 languages: Arabic, Bulgarian, Catal
 
 Not in a backup: downloaded speech models, translation models and typing dictionaries (they download again when needed).
 
-> **The backup isn't encrypted.** With *API keys and passwords* ticked, anyone who has the file can use your providers at your expense, and your Dictate Cloud credit. The yellow note at the top says what the archive will contain. Keep such a backup to yourself; if one has been shared, create new keys at the provider.
+<img src="images/more/backup_password.png" width="300" alt="Password protection">
+
+**Password protection:** tick **Encrypt with a password** at the bottom and type the password twice (at least 8 characters). The whole file is then encrypted (AES-256), keys included, and its name ends in `_encrypted.zip`. Only that password opens it again: if you forget it, nobody can restore the backup, not even you. Dictate 6.4.0 and older can't open an encrypted backup and report it as an invalid archive.
+
+> **Without a password, the backup isn't encrypted.** With *API keys and passwords* ticked, anyone who has the file can use your providers at your expense, and your Dictate Cloud credit. The yellow note at the top says what the archive will contain. Keep such a backup to yourself or protect it with a password; if one has been shared, create new keys at the provider.
 
 ## Restore data
 
@@ -53,7 +57,7 @@ Not in a backup: downloaded speech models, translation models and typing diction
 1. Choose the **Restore mode**:
    - **Merge with current data** (default): settings from the backup are applied; keys already on the phone stay wherever the backup has none. Prompts and history entries from the backup are **added** to yours, unless you already have them: restoring the same backup twice changes nothing the second time. The dictionary only gains the words it doesn't have.
    - **Erase and overwrite current data**: each ticked part is replaced by the backup's; what you don't tick stays as it is.
-2. Tap **Select file** and pick the backup. Dictate shows when and with which version it was made. A note that it was made with another version is normal after an update.
+2. Tap **Select file** and pick the backup. If it's password-protected, type the password and tap **Unlock** first. Dictate shows when and with which version it was made. A note that it was made with another version is normal after an update.
 3. Choose **what to restore** and tap **Restore**.
 
 If the backup was made without keys, restoring with **Erase and overwrite** removes the keys on this phone, including a Dictate Cloud recovery code, which can't be typed back in. Write the recovery code down first (see [Dictate Cloud](Dictate-Cloud#the-recovery-code)).

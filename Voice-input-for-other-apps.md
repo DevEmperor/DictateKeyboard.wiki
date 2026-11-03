@@ -32,6 +32,7 @@ It listens until three seconds after you stop speaking, gives up after eight sec
 |---|---|
 | **Gboard** | Its microphone always uses Google's recognizer; no other app can take it over. Use the [floating button](Floating-button). |
 | **HeliBoard, OpenBoard, AOSP keyboard** | Path 1: turn on Dictate voice input. |
+| **Microsoft SwiftKey** | Path 2, once *Rich input → Multi-modal voice typing* is off in SwiftKey and Google voice typing is turned off. SwiftKey often loses the text on its way into the app, especially on Android 17. That is a SwiftKey bug that Dictate can't work around. Use the [floating button](Floating-button) instead. |
 | Apps with a search microphone | Usually path 2 or 3. |
 
 ## Good to know

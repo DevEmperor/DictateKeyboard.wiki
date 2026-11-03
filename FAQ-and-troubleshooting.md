@@ -175,6 +175,10 @@ That's by design: it streams in the background and inserts the text at the end, 
 
 The calling keyboard decides how voice input is shown; Dictate can't keep the other keyboard on screen. Gboard's microphone always uses Google. See [Voice input for other apps](Voice-input-for-other-apps).
 
+### With SwiftKey's microphone, the text never appears in the app
+
+Dictate transcribes and hands the text to SwiftKey, and SwiftKey is the one that types it into the app. On Android 17 it often fails at that step and discards the text; FUTO Voice Input has the same problem with SwiftKey. Dictate can't fix this from its side. Use the [floating button](Floating-button), which types the text in itself and leaves SwiftKey as your keyboard. Details in [Voice input for other apps](Voice-input-for-other-apps).
+
 ### "Dictate voice input" isn't offered on a phone that isn't set to English
 
 In Dictate 6.4.0 and older, the voice input was only offered when English was one of the phone's languages. This is fixed in the next version. Until then, add English as a second phone language, enable **Dictate voice input** in Android's keyboard list, and make sure Google voice typing is off.

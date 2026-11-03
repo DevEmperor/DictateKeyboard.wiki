@@ -105,7 +105,7 @@ Changes reach the keyboard immediately.
 | **Typing shortcut (optional)** | Only for snippets. See [Snippets and typing shortcuts](#snippets-and-typing-shortcuts). |
 | **Requires selection** | On: the prompt works on the selected text (or the whole field if nothing is selected) and replaces it. Off: the instruction is sent on its own and the answer is inserted. Snippets cannot use this; automatic prompts always have it on. |
 | **Apply automatically** | Runs the prompt on every dictation. See [Automatic prompts](#automatic-prompts). |
-| **Reasoning** | How hard a "thinking" model thinks for this prompt. **Default** uses the global [Reasoning effort](#settings-reference). |
+| **Reasoning** | How hard a "thinking" model thinks for this prompt. **Global setting** uses the global [Reasoning effort](#settings-reference). |
 | **Share to community** | Suggests the prompt for the community library (see below). |
 
 Long-press **Requires selection** or **Apply automatically** to see a short explanation. **Delete** (only when editing) removes the prompt immediately. Prompts have no icon setting: the keyboard picks the icon from the prompt's type.
@@ -212,12 +212,12 @@ The command word works in every dictation on the phone: keyboard, [floating butt
 | **Manage prompts** | — | Opens the prompt list. |
 | **Command word** | Off | A spoken trigger word, see [The command word](#the-command-word). The (i) button explains it. |
 | **Auto-formatting** | off | Carries out spoken formatting commands, see [Auto-formatting](#auto-formatting). |
-| **Reasoning effort** | Off | For "thinking" models only: how much the model may think before answering (**Off, Minimal, Low, Medium, High, Custom**). More thinking is slower and costs more. **Off** lets the provider decide. Each prompt can override this. |
+| **Reasoning effort** | Provider default | For "thinking" models only: how much the model may think before answering (**Provider default, No thinking, Minimal, Low, Medium, High, Custom**). More thinking is slower and costs more. **Provider default** sends nothing, so the provider decides, and a model that thinks by default (many Ollama models do) keeps thinking. **No thinking** asks it not to think at all. Each prompt can override this. |
 | **Rewording instruction** | Default | Extra guidance added to every prompt (not to auto-formatting). **Default** tells the model to return only the result, in the language of your text. **None** adds nothing; **Custom** adds your own text. |
 
 <img src="images/rewording/prompt-layout-dialog.png" width="250" alt="Prompt layout"> <img src="images/rewording/reasoning-effort-dialog.png" width="250" alt="Reasoning effort"> <img src="images/rewording/rewording-instruction-dialog.png" width="250" alt="Rewording instruction">
 
-About **Reasoning effort**: some models do not accept every value. When a provider refuses the value you chose, Dictate automatically asks again with the nearest value that provider accepts.
+About **Reasoning effort**: some models do not accept every value. When a provider refuses the value you chose, Dictate automatically asks again: with the nearest value the provider names in its answer, or, if it names none, without the setting, so the provider's default applies. The setting also applies to prompts you run on a [shared recording](Transcribe-files) and to dictations from your [watch](Wear-OS).
 
 About the **Default rewording instruction**: because it asks for an answer in the language of your text, a German "Fix Grammar" prompt used on an English text answers in English. A prompt that explicitly asks for a translation still translates.
 

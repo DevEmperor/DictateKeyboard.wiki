@@ -66,6 +66,7 @@ Each request may take as long as the **Request timeout** (**Settings → Dictate
 
 - **Stop** it with the stop button. The recording is kept: tap **Stopped, recording kept** to send it again, or send it later from the **History** panel (↻).
 - A small **detour icon** next to *Transcribing…* means the [fallback](Transcription-providers#choosing-the-transcription-provider-and-a-fallback) took over.
+- With **real-time** on a slow connection, Dictate first sends what you said that is still waiting on the phone. That can take a while, but nothing is lost. See [On a slow connection](Realtime-and-live-preview#on-a-slow-connection).
 
 ### "Request timed out"
 
@@ -98,6 +99,8 @@ The key works, but the provider does not let it use that model. Two common reaso
 - **An OpenAI project that only allows certain models.** OpenAI refuses every other model for the project's keys. Allow the model in your OpenAI project's settings (*Limits*), or choose a model the project allows in the provider's settings in Dictate.
 - **A model that no longer exists**, or a typo in the model name. Pick a current one with the magnifier next to the model field.
 
+With real-time on, the project also has to allow the **Real-time model** (*gpt-live-transcribe* by default). If it doesn't, there is no message: no live text appears, and the recording is transcribed the normal way after you stop. Allow the model, or set the **Real-time model** to one the project allows, such as *gpt-transcribe*.
+
 The gear on the message opens the provider's settings.
 
 ### "Choose a rewording model for …"
@@ -128,7 +131,7 @@ These providers have no speech recognition; they can only reword. Use another pr
 
 ### Gemini fails with an error 400
 
-At the time of writing (November 2026), Google's batch model *gemini-3.5-transcribe* answers every request with an error. Turn on [real-time](Realtime-and-live-preview) to use *gemini-3.5-transcribe-live*, or choose another model.
+In October 2026, Google's batch model *gemini-3.5-transcribe* refused every request from some keys with *"Thinking is not enabled for this model"*, and its free tier allows only a few requests a minute. When the model refuses a recording, Dictate now sends it to *gemini-3.6-flash* instead, so the dictation still goes through. If that fails too, tap the message to see Google's answer. Choose another **Transcription model** in the Gemini settings if it keeps happening.
 
 ### The connection test says "connected", but dictation fails
 

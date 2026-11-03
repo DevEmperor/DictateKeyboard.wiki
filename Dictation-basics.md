@@ -162,6 +162,7 @@ In some chat apps, instant recording can also start after you send a message, be
 | **Instant output** | on | Inserts the whole text at once. Off: the text is typed out letter by letter. |
 | **Typing speed** | 5 | How fast the text is typed out when Instant output is off (1 = slow, 10 = fast). |
 | **Break into paragraphs** | Off | Starts a new paragraph at the next sentence end after this many words (5 to 100). Only for plain dictations, not for reworded text. |
+| **Leave off the final full stop** | off | A dictation that is a single sentence ends without a period, which suits notes, list items and chat replies. A dictation of several sentences keeps every mark, and "?" and "!" always stay. Dictate again right behind it and the period comes back. |
 | **Resend button** | on | Keeps a failed recording so you can send it again with **↻ Try again**. |
 | **Haptic feedback** | off | Vibrates when a recording starts and stops, when the text is ready and when a rewording is done. |
 | **Remember last dictation** | on | Keeps your last dictation so the floating button can undo it and the classic layout can insert it again. Never kept for password fields or in incognito mode. |

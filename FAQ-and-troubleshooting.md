@@ -36,6 +36,10 @@ Whisper models punctuate where you pause and don't capitalise after a period, an
 - Use a model that punctuates well itself (Parakeet or Canary), see [On-device transcription](On-device-transcription#which-model).
 - Or save a rewording prompt like *"Add missing punctuation and capitalise sentence starts. Change nothing else."* with **Apply automatically** on. This needs a rewording provider with internet. See [Rewording & prompts](Rewording-and-prompts).
 
+### Every dictation ends with a period, even a short note
+
+Speech models end what they write with a period, so "buy tofu" comes out as "Buy tofu.". Turn on **Leave off the final full stop** under **Settings → Dictate → Output**: a dictation that is a single sentence then ends without one. A dictation of several sentences keeps all its punctuation. See [Output settings](Dictation-basics#output-settings).
+
 ### On-device is slow, even for a short sentence
 
 Whisper models always work through a 30-second window, however short the recording. The model is also loaded into memory the first time and unloaded when the phone needs memory. For short dictations, Parakeet, Canary or SenseVoice are much faster.

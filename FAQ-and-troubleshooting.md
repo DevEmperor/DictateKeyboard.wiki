@@ -123,7 +123,7 @@ Usually the rewording model no longer exists, or isn't a chat model (a real-time
 
 ### Rewording comes back empty or is slow
 
-"Thinking" models spend part of their answer budget on thinking. Set **Reasoning effort** to *No thinking* under **Settings → Dictate → Rewording (AI)**; if your model doesn't accept that, try *Low*. *Provider default* lets the provider decide, which may be *Medium*, and on Ollama, models such as Qwen think whenever nothing is said.
+"Thinking" models spend part of their answer budget on thinking. Set **Reasoning effort** to *No thinking* in the rewording provider's settings (**Settings → Dictate → AI providers**, tap the provider); if your model doesn't offer that, pick the lowest value it lists. *Provider default* lets the provider decide, which may be *Medium*, and on Ollama, models such as Qwen think whenever nothing is said.
 
 ### OpenAI is retiring the GPT-4 models
 

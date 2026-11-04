@@ -60,11 +60,16 @@ Tap a provider to open its settings. Only the fields that apply to that provider
 | **Transcription model** | The speech model. Empty = the provider's default, which can change with app updates. The magnifier opens a list of the provider's models; you can also type any model name. |
 | **Real-time model** | The model for [real-time transcription](Realtime-and-live-preview). |
 | **Rewording model** | The text model for prompts. Empty = the provider's default. **Mistral AI, xAI, Together AI, DeepInfra, DeepSeek, Ollama and your own servers have no default here; choose a model for them.** The field says *required* for those, and a rewording without a model shows *Choose a rewording model for …* instead of being sent. |
+| **Reasoning effort** | For "thinking" models only: how much the rewording model may think before answering. The list offers only the values that model accepts (checked by Dictate in November 2026), for example *No thinking, Low, Medium, High, Extra high* for GPT-6 Luna. The first entry sends nothing, so the provider decides; where Dictate itself asks for less, it says so, as in *No thinking (default)*. For a model Dictate doesn't know, you type the value. Hidden for models that have no such setting. More thinking is slower and costs more. Each [prompt](Rewording-and-prompts#the-prompt-editor) can ask for more or less. |
 | **Single-call multimodal** | One audio-capable chat model transcribes and formats in a single request. Only for models that accept audio; a pure speech model fails with this switch on. |
 | **Wake up early** (own servers) | Pings the server as soon as a recording starts, so a sleeping machine has time to wake up. |
 | **Trust user certificates** | Trusts certificates you installed yourself, for servers behind a private certificate authority. |
 
 When a test fails, the message says what is wrong in plain words (wrong key, no quota, server unreachable…) followed by the provider's own error.
+
+<img src="images/providers/reasoning-effort-dialog.png" width="250" alt="Reasoning effort for GPT-6 Luna">
+
+About **Reasoning effort**: it sits with the provider because every model names its values differently: Mistral knows only *No thinking* and *High*, OpenAI's GPT-6 Sol has no *No thinking* at all. It applies to every rewording, also to prompts on a [shared recording](Transcribe-files) and to dictations from your [watch](Wear-OS). If a provider still refuses a value, Dictate asks again with the nearest value the provider names, or without the setting. Until November 2026 this was a single setting under **Rewording (AI)**; the update moves it into each provider, with the nearest value its rewording model accepts.
 
 ## Which provider can do what
 

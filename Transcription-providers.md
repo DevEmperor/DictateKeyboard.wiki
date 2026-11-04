@@ -78,7 +78,7 @@ About **Reasoning effort**: it sits with the provider because every model names 
 | **Dictate Cloud** | ✓ | – | ✓ | Prepaid credit instead of a key. See [Dictate Cloud](Dictate-Cloud). |
 | **OpenAI** | ✓ | ✓ | ✓ | |
 | **Groq** | ✓ | – | ✓ | Fast Whisper models. |
-| **OpenRouter** | ✓ | – | ✓ | Many models behind one key; EU region available. Ignores custom words. |
+| **OpenRouter** | ✓ | – | ✓ | Many models behind one key; EU region available. Ignores custom words. With *deepgram/nova-3* through OpenRouter, set your language: it does not detect it there (November 2026). |
 | **Google Gemini** | ✓ | ✓ | ✓ | |
 | **Anthropic (Claude)** | – | – | ✓ | Rewording only. |
 | **Together AI**, **DeepInfra**, **DeepSeek** | – | – | ✓ | Rewording only; choose a model. |

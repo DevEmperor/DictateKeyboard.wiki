@@ -78,7 +78,7 @@ About **Reasoning effort**: it sits with the provider because every model names 
 | **Dictate Cloud** | ✓ | – | ✓ | Prepaid credit instead of a key. See [Dictate Cloud](Dictate-Cloud). |
 | **OpenAI** | ✓ | ✓ | ✓ | |
 | **Groq** | ✓ | – | ✓ | Fast Whisper models. |
-| **OpenRouter** | ✓ | – | ✓ | Many models behind one key; EU region available. Ignores custom words. With *deepgram/nova-3* through OpenRouter, set your language: it does not detect it there (November 2026). |
+| **OpenRouter** | ✓ | – | ✓ | Many models behind one key; EU region available. With *deepgram/nova-3* through OpenRouter, set your language: it does not detect it there, and it gets no custom words (November 2026). |
 | **Google Gemini** | ✓ | ✓ | ✓ | |
 | **Anthropic (Claude)** | – | – | ✓ | Rewording only. |
 | **Together AI**, **DeepInfra**, **DeepSeek** | – | – | ✓ | Rewording only; choose a model. |
@@ -95,7 +95,7 @@ About **Reasoning effort**: it sits with the provider because every model names 
 | **Your own server** | ✓ | optional | ✓ | Any OpenAI-compatible endpoint. |
 | **On-device (offline)** | ✓ | with live models | – | See [On-device transcription](On-device-transcription). |
 
-Custom words are used differently by each provider: Deepgram, AssemblyAI, ElevenLabs and the on-device engine ignore them, and OpenRouter discards them. See [Custom words & mappings](Custom-words-and-mappings).
+Custom words reach every online provider, as a hint or as a list of terms; Deepgram, AssemblyAI and ElevenLabs charge a little extra for them. The on-device engine ignores them. See [Custom words & mappings](Custom-words-and-mappings).
 
 ## Network settings
 

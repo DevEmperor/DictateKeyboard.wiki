@@ -43,7 +43,7 @@ Picking the right language matters with some models: Whisper, for example, **tra
 ## Good to know
 
 - The file is sent to your **transcription provider**, or stays on the phone with the [on-device engine](On-device-transcription).
-- Your custom words, the style example, auto-formatting, automatic prompts and mappings are **not** applied here: it is someone else's speech, read as it was said. Run a prompt by hand if you want one.
+- Your [custom words](Custom-words-and-mappings#custom-words) and the style example help the speech model here as they do in dictation, the example in the file's language. Auto-formatting, automatic prompts and mappings are **not** applied: it is someone else's speech, read as it was said. Run a prompt by hand if you want one.
 - **Speed up audio** applies to files too.
 - Long files are cut into pieces when they are bigger than the provider's upload limit (25 MB for OpenAI and Groq, for example). The cuts are made in pauses, never inside a word, and the texts are joined afterwards.
 - The file format is detected automatically and converted when the provider needs a different one (WhatsApp's `.opus`, for example). From a video, only the sound is used.

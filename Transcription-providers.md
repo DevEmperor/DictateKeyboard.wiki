@@ -52,8 +52,8 @@ Tap a provider to open its settings. Only the fields that apply to that provider
 | Field | What it does |
 |---|---|
 | **Key icon** (top right) | Opens the provider's own page for creating an API key. |
-| **Region** | Soniox (United States, European Union, Japan, India) and OpenRouter (Worldwide, European Union). A Soniox key belongs to its region: after switching, enter a key from that region. |
-| **Base URL** | For your own servers, Ollama, SiliconFlow and Azure. An address starting with `http://` shows a warning: the key and your recordings travel unencrypted. |
+| **Region** | Soniox (United States, European Union, Japan, India), OpenRouter (Worldwide, European Union) and SiliconFlow (China (mainland), Worldwide). A Soniox key belongs to its region: after switching, enter a key from that region. SiliconFlow's worldwide host (siliconflow.com) offers no transcription, so there it can only reword. |
+| **Base URL** | For your own servers, Ollama and Azure. An address starting with `http://` shows a warning: the key and your recordings travel unencrypted. |
 | **API key** | The key from the provider. The eye icon shows it. |
 | **Test connection** | Checks the key and the address with one request. It does not test transcription. |
 | **Test transcription** | Sends a two-second test recording and shows what came back. This proves that dictation works; the provider bills this one tiny request. |
@@ -89,7 +89,7 @@ About **Reasoning effort**: it sits with the provider because every model names 
 | **AssemblyAI** | ✓ | ✓ | – | |
 | **Azure Speech** | ✓ | – | – | MAI-Transcribe, only in six Azure regions (named in the dialog). |
 | **xAI (Grok)** | ✓ | ✓ | ✓ | |
-| **SiliconFlow** | ✓ | – | ✓ | Reachable from mainland China. |
+| **SiliconFlow** | ✓ | – | ✓ | Reachable from mainland China. Transcription only in the China region; the worldwide host had none left in November 2026. |
 | **Scaleway**, **OVHcloud** | ✓ | – | ✓ | EU-hosted. Scaleway needs a payment method on file before it answers. |
 | **Ollama** | – | – | ✓ | Your own server; no key. Rewording only. |
 | **Your own server** | ✓ | optional | ✓ | Any OpenAI-compatible endpoint. |

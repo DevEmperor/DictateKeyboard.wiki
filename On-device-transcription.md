@@ -32,7 +32,7 @@ Tap a family row (Whisper, Kroko) to see its versions. Bigger models are more ac
 ## Settings in the dialog
 
 - **Hold send while recording — or stop while it uploads — to use this model instead of the cloud.** With this ticked, you can choose on-device per dictation: hold the send button while recording, or tap stop while a cloud transcription uploads, and this recording is transcribed on the phone instead.
-- **Unload idle model after … min** (default 5): frees the memory when you haven't dictated for a while. The next dictation then takes a moment longer to start. At 0, the model stays loaded until Android needs the memory.
+- **Unload idle model after … min** (default 5): frees the memory when you haven't dictated for a while. Dictate loads the model again as soon as you start the next recording, so it is usually ready by the time you stop; only a dictation shorter than the loading waits for the rest of it. At 0, the model stays loaded until Android needs the memory.
 
 ## Good to know
 

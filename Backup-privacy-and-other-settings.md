@@ -116,6 +116,7 @@ Dictate doesn't ask for your contacts, photos, camera or location. Contact names
 
 - **Version**: tap to copy it, for example when you report a problem.
 - **What's new**: takes any feature tour again.
+- **More apps**: the developer's other apps. For now that is SayOVA, an AI voice assistant for Wear OS watches, with links to Google Play and its website. A few days after the update, the Smartbar points there once; tap **×** and it doesn't come back.
 - **Website**, **Changelog** (the release notes on GitHub), **Repository (GitHub)**.
 - **Based on FlorisBoard**: Dictate is a fork of FlorisBoard by Patrick Goldinger and contributors.
 - **Feedback & support**: sends an e-mail to the developer.

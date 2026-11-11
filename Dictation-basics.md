@@ -64,7 +64,7 @@ While you record you can also tap prompt buttons to queue them for this dictatio
 
 <img src="images/dictation/transcribing.png" width="320" alt="Transcribing"> <img src="images/dictation/transcribed.png" width="320" alt="The text is inserted">
 
-After you send, the Smartbar shows **Transcribing…**. After a second a small counter shows how long it has taken. Then the text is inserted at the cursor, with a space in front of it when needed.
+After you send, the Smartbar shows **Transcribing…**. After a second a small counter shows how long it has taken. Then the text is inserted at the cursor, with a space in front of it when needed. Dictated into the middle of a sentence, it also ends without the full stop the speech service adds, and with a space before the word that follows.
 
 - A **phone icon** after "Transcribing…" means the transcription runs on your phone.
 - A **detour icon** means your provider could not be reached and your fallback provider took over (see [Transcription providers](Transcription-providers)).
@@ -163,7 +163,7 @@ In some chat apps, instant recording can also start after you send a message, be
 | **Typing speed** | 5 | How fast the text is typed out when Instant output is off (1 = slow, 10 = fast). |
 | **Break into paragraphs** | Off | Starts a new paragraph at the next sentence end after this many words (5 to 100). Only for plain dictations, not for reworded text. |
 | **Leave off the final full stop** | off | A dictation that is a single sentence ends without a period, which suits notes, list items and chat replies. A dictation of several sentences keeps every mark, and "?" and "!" always stay. Dictate again right behind it and the period comes back. |
-| **Match the first letter to the sentence** | on | Speech services start every dictation with a capital letter. Dictated into the middle of a sentence, the first word is written small (German "Ich habe *gestern* angerufen"), and after a full stop, "?" or "!" it gets a capital. Nouns, names and "I" keep their capital: the keyboard's word list decides, so this works for the languages you have added to the Dictate keyboard, and only while it is in use. The bundled English word list doesn't record capitals, so in English the first word stays as the speech service wrote it. After an abbreviation ("e.g."), "..." or ":" the word is left as it was. |
+| **Match the first letter to the sentence** | on | Speech services start every dictation with a capital letter. Dictated into the middle of a sentence, the first word is written small ("We met *again*", "Ich habe *gestern* angerufen"), and after a full stop, "?" or "!" it gets a capital. Nouns, names and "I" keep their capital: the keyboard's word list decides, so this works for the languages you have added to the Dictate keyboard, and only while it is in use. After an abbreviation ("e.g."), "..." or ":" the word is left as it was. |
 | **Resend button** | on | Keeps a failed recording so you can send it again with **↻ Try again**. |
 | **Haptic feedback** | off | Vibrates when a recording starts and stops, when the text is ready and when a rewording is done. |
 | **Remember last dictation** | on | Keeps your last dictation so the floating button can undo it and the classic layout can insert it again. Never kept for password fields or in incognito mode. |

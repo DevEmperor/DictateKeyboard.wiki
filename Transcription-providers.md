@@ -86,7 +86,7 @@ About **Reasoning effort**: it sits with the provider because every model names 
 | **Soniox** | ✓ | ✓ | – | Regions US, EU, Japan, India. |
 | **ElevenLabs Scribe** | ✓ | ✓ | – | |
 | **Deepgram** | ✓ | ✓ | – | |
-| **AssemblyAI** | ✓ | ✓ | – | |
+| **AssemblyAI** | ✓ | ✓ | – | The transcription model *dictation* returns the text in one quick request (under a second for a short dictation) and takes out fillers, false starts and self-corrections ("Send it to Mark, no wait, send it to Lisa." → "Send it to Lisa."). It costs about three times the default model ($0.62 against $0.21 per hour of audio, November 2026). Recordings over 20 minutes and AMR files go to the default model instead. |
 | **Azure Speech** | ✓ | – | – | MAI-Transcribe, only in six Azure regions (named in the dialog). |
 | **xAI (Grok)** | ✓ | ✓ | ✓ | |
 | **SiliconFlow** | ✓ | – | ✓ | Reachable from mainland China. Transcription only in the China region; the worldwide host had none left in November 2026. |

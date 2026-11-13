@@ -237,5 +237,6 @@ The rewording provider is chosen under **Settings → Dictate → AI providers �
 
 - Every AI prompt, automatic prompt, auto-formatting pass and live prompt is a separate request to your rewording provider. Snippets are free.
 - Rewording needs an internet connection, even when transcription runs on the phone.
-- A "Requires selection" prompt with nothing selected rewrites the **whole field**.
+- A "Requires selection" prompt with nothing selected rewrites the **whole field**. Dictate waits until the app has selected all of it and reads the whole text back. If the app does not hand it over, the prompt stops with "Couldn't read the whole text – select it first" and leaves the field as it was; select the text yourself and tap the prompt again.
+- **Version 6.4.0 and older:** with nothing selected, a prompt saw only the text near the cursor (at most 256 characters before it and 128 after it) and still replaced the whole field, so the rest of a longer text was lost. Select the text yourself first there.
 - The style example sentence under **Formatting & vocabulary** belongs to transcription, not to rewording. See [Custom words & mappings](Custom-words-and-mappings).

@@ -17,6 +17,7 @@ A freshly downloaded model is selected automatically. You can keep one normal mo
 | **Parakeet TDT 110M** | English | 137 MB | Fast, writes punctuation. A good first choice for English. |
 | **Canary 180M Flash** | English, German, French, Spanish | 208 MB | Needs to know the language: pick it in [Dictation languages](Dictation-languages). With *Detect automatically* it assumes English. |
 | **Parakeet Ultra** | 25 European languages | 671 MB | Strong all-rounder for Europe. |
+| **Fluid Speech Pro** | 25 European languages | 729 MB | The most accurate model for Europe, with clearly fewer mistakes than Parakeet Ultra, but slower. Now and then it writes a number out in words. |
 | **FastConformer German** | German | 137 MB | Small and quick; punctuation limited to `. , ?`. |
 | **SenseVoice Small** | Chinese, Cantonese, English, Japanese, Korean | 240 MB | The best offline choice for Chinese, Japanese and Korean. |
 | **Dolphin Base** | 40 Asian and Eastern languages | 105 MB | Not for English. |

@@ -85,7 +85,7 @@ About **Reasoning effort**: it sits with the provider because every model names 
 | **Together AI**, **DeepInfra**, **DeepSeek** | – | – | ✓ | Rewording only; choose a model. |
 | **Mistral AI** | ✓ | – | ✓ | EU-hosted. Real-time is switched off. |
 | **Soniox** | ✓ | ✓ | – | Regions US, EU, Japan, India. |
-| **ElevenLabs Scribe** | ✓ | ✓ | – | |
+| **ElevenLabs Scribe** | ✓ | ✓ | – | Uses Scribe v3 (*scribe_v3*, in real time *scribe_v3_live*), released in November 2026 at the price of v2. Scribe v2 stays selectable. |
 | **Deepgram** | ✓ | ✓ | – | |
 | **AssemblyAI** | ✓ | ✓ | – | The transcription model *dictation* returns the text in one quick request (under a second for a short dictation) and takes out fillers, false starts and self-corrections ("Send it to Mark, no wait, send it to Lisa." → "Send it to Lisa."). It costs about three times the default model ($0.62 against $0.21 per hour of audio, November 2026). Recordings over 20 minutes and AMR files go to the default model instead. |
 | **Azure Speech** | ✓ | – | – | MAI-Transcribe, only in six Azure regions (named in the dialog). |

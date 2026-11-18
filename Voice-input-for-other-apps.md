@@ -26,6 +26,8 @@ Some apps and keyboards use Android's built-in speech recognizer. If you set Dic
 
 It listens until three seconds after you stop speaking, gives up after eight seconds of silence, and records at most three minutes per request.
 
+**Android 15 and newer:** Android no longer lets a speech recognizer from an app store use the microphone on its own when another app calls it. The calling app then gets a permission error (error 9) and no text. It works while Dictate's accessibility service is on (the one the [floating button](Floating-button) needs, under Android's *Settings → Accessibility*): it keeps Dictate allowed to record. You don't have to use the button for that.
+
 ## Which keyboards use which
 
 | Keyboard | How to dictate with Dictate |

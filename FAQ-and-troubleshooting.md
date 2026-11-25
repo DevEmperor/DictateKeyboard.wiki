@@ -125,9 +125,9 @@ Usually the rewording model no longer exists, or isn't a chat model (a real-time
 
 "Thinking" models spend part of their answer budget on thinking. Set **Reasoning effort** to *No thinking* in the rewording provider's settings (**Settings → Dictate → AI providers**, tap the provider); if your model doesn't offer that, pick the lowest value it lists. *Provider default* lets the provider decide, which may be *Medium*, and on Ollama, models such as Qwen think whenever nothing is said.
 
-### OpenAI is retiring the GPT-4 models
+### OpenAI is retiring older models
 
-OpenAI switches off gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini on 14 January 2027, and whisper-1 and the gpt-4o transcribe models on 26 February 2027. If you chose one of them yourself, pick a newer model in the OpenAI provider settings before then.
+OpenAI switches off gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro on 11 December 2026; gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini on 14 January 2027; and whisper-1 and the gpt-4o transcribe models on 26 February 2027. Dictate's own defaults use none of them. If you chose one of them yourself, pick a newer model in the OpenAI provider settings before then, such as *gpt-6-luna*.
 
 ### Claude, Together, DeepInfra, DeepSeek or Ollama can't transcribe
 

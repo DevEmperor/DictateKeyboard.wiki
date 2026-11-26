@@ -212,7 +212,7 @@ The command word works in every dictation on the phone: keyboard, [floating butt
 | **Manage prompts** | — | Opens the prompt list. |
 | **Command word** | Off | A spoken trigger word, see [The command word](#the-command-word). The (i) button explains it. |
 | **Auto-formatting** | off | Carries out spoken formatting commands, see [Auto-formatting](#auto-formatting). |
-| **Rewording instruction** | Default | Extra guidance added to every prompt (not to auto-formatting). **Default** tells the model to return only the result, in the language of your text. **None** adds nothing; **Custom** adds your own text. |
+| **Rewording instruction** | Default | Extra guidance added to every prompt. **Default** tells the model to return only the result, in the language of your text. **None** adds nothing; **Custom** adds your own text, and that text also goes to auto-formatting, where it applies to every dictation (for example "Write numbers as digits."). |
 
 <img src="images/rewording/prompt-layout-dialog.png" width="250" alt="Prompt layout"> <img src="images/rewording/rewording-instruction-dialog.png" width="250" alt="Rewording instruction">
 

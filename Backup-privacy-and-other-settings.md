@@ -15,7 +15,7 @@ This page covers the **Other** screen (the look and language of the settings, th
 | **Physical keyboard** | — | See [Physical keyboard](Physical-keyboard). |
 | **Clear cache** | — | Deletes temporary files the app can create again: a shared file being transcribed, downloaded GIFs, decoded images. Your history, recordings, settings and dictionaries are not touched. The cache is also emptied every time the app starts fresh. |
 
-The settings app is fully translated into 20 languages: Arabic, Bulgarian, Catalan, Chinese (Simplified), Czech, Dutch, French, German, Hungarian, Indonesian, Italian, Japanese, Latvian, Polish, Portuguese, Portuguese (Brazil), Russian, Spanish, Turkish and Ukrainian. In the other languages you'll see some screens partly in English.
+The settings app is fully translated into 21 languages: Arabic, Bulgarian, Catalan, Chinese (Simplified), Chinese (Traditional, Taiwan), Czech, Dutch, French, German, Hungarian, Indonesian, Italian, Japanese, Latvian, Polish, Portuguese, Portuguese (Brazil), Russian, Spanish, Turkish and Ukrainian. In the other languages you'll see some screens partly in English.
 
 ## Back up data
 

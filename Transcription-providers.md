@@ -65,6 +65,7 @@ Tap a provider to open its settings. Only the fields that apply to that provider
 | **Single-call multimodal** | One audio-capable chat model transcribes and formats in a single request. Only for models that accept audio; a pure speech model fails with this switch on. |
 | **Wake up early** (own servers) | Pings the server as soon as a recording starts, so a sleeping machine has time to wake up. |
 | **Trust user certificates** | Trusts certificates you installed yourself, for servers behind a private certificate authority. |
+| **Client certificate** | For a server that asks the app to identify itself with a certificate (mutual TLS), for example one behind Cloudflare Access. Tap it to pick a certificate installed on the phone (*Settings → Security → Encryption & credentials → Install a certificate → VPN & app user certificate*); Android asks once whether Dictate may use it. Only the certificate's name is stored in Dictate. The watch's own requests don't use it. |
 
 When a test fails, the message says what is wrong in plain words (wrong key, no quota, server unreachable…) followed by the provider's own error.
 

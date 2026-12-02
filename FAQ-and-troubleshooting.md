@@ -127,7 +127,17 @@ Usually the rewording model no longer exists, or isn't a chat model (a real-time
 
 ### OpenAI is retiring older models
 
-OpenAI switches off gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro on 11 December 2026; gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini on 14 January 2027; and whisper-1 and the gpt-4o transcribe models on 26 February 2027. Dictate's own defaults use none of them. If you chose one of them yourself, pick a newer model in the OpenAI provider settings before then, such as *gpt-6-luna*.
+OpenAI switches off gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro on 11 December 2026; gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini on 14 January 2027; and whisper-1 and the gpt-4o transcribe models on 26 February 2027. Dictate's own defaults use none of them. If you chose one of them yourself, pick a newer model in the OpenAI provider settings before then. OpenAI recommends *gpt-6.2-sol* for gpt-5, gpt-5-pro, o3 and o3-pro, *gpt-6.1-terra* for gpt-5-mini, *gpt-6-luna* for gpt-5-nano and the gpt-4 models, and *gpt-transcribe* for the transcription models.
+
+### Dictate says a provider switches off my model
+
+When a provider announces a date on which it stops serving a model, Dictate tells whoever has chosen that model for transcription, real-time, rewording or the fallback:
+
+- **In the Smartbar**, once per model: for example *OpenAI switches off gpt-5 on 11 Dec 2026*. **Change** opens **AI providers**; the ✗ hides the notice.
+- **In the provider's settings**, a red line under the model field gives the date and the model the provider recommends instead.
+- **After the date**, a request the provider refuses says *OpenAI switched off gpt-5* instead of *Model not available for this key*, and the error details name the recommended model. Dictate also recognises the providers' own wording for this, so a model it has no date for is named the same way.
+
+Dictate never swaps the model for you, since the replacement may be priced differently. An empty model field follows Dictate's default for that provider, and those defaults are kept current, so it never needs this.
 
 ### Claude, Together, DeepInfra, DeepSeek or Ollama can't transcribe
 

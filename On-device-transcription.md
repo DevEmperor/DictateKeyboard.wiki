@@ -21,7 +21,7 @@ A freshly downloaded model is selected automatically. You can keep one normal mo
 | **FastConformer German** | German | 137 MB | Small and quick; punctuation limited to `. , ?`. |
 | **SenseVoice Small** | Chinese, Cantonese, English, Japanese, Korean | 240 MB | The best offline choice for Chinese, Japanese and Korean. |
 | **Dolphin Base** | 40 Asian and Eastern languages | 105 MB | Not for English. |
-| **GigaAM v3 Russian** | Russian | 233 MB | Writes punctuation and numbers. |
+| **GigaAM v4** | Russian, English | 247 MB | The best offline choice for Russian: a quarter fewer mistakes than GigaAM v3, which it replaces. Writes punctuation and capitals in both languages. If you have GigaAM v3, it keeps working; download v4 and delete v3 when you like. |
 | **Parakeet German (primeline)** | German | 671 MB | A German fine-tune of Parakeet. |
 | **Whisper** (Tiny, Base, Small, also English-only versions) | 99 languages | 104–376 MB | Detects the language by itself. Slower: it always works through a 30-second window, even for a short sentence. |
 | **Kroko** (live) | English, German, French, Spanish, Italian, Dutch, Portuguese, Swedish, Turkish, Hebrew | 71–156 MB | Types while you speak. Needs **Real-time transcription** on (see [Realtime & live preview](Realtime-and-live-preview)). |

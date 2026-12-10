@@ -24,7 +24,7 @@ Most providers read them as part of the style hint. Those with a field of their 
 - The list is a hint, not a rule, and models follow it to different degrees. A name that sounds like a common one tends to keep the common spelling: OpenAI's **gpt-transcribe** writes *Marion* when it hears it, even with *Mareon* on the list (tested November 2026). For such a word, add a mapping `Marion` → `Mareon`.
 - The **on-device engine does not use custom words** (nor the style sentence). Use custom mappings with on-device transcription.
 - **Deepgram, AssemblyAI and ElevenLabs charge a little extra** when a list is sent: Deepgram about $0.08 per hour of audio, AssemblyAI $0.05 per hour (its real-time Pro model includes it), ElevenLabs 20 % (November 2026). An empty list costs nothing.
-- Through **OpenRouter** the list reaches OpenAI, Azure, Mistral and the Whisper models, but not Deepgram's. OpenAI's *gpt-realtime-whisper* takes no list either.
+- Through **OpenRouter** the list reaches OpenAI, Azure, Mistral and the Whisper models, but not Deepgram's or Cohere's (Cohere takes no list at all). OpenAI's *gpt-realtime-whisper* takes no list either.
 - If a provider ever refuses the list, Dictate transcribes once more without it, so a word list never costs you a dictation.
 
 ## Custom mappings

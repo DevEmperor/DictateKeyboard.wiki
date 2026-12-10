@@ -16,10 +16,11 @@ A freshly downloaded model is selected automatically. You can keep one normal mo
 |---|---|---|---|
 | **Parakeet TDT 110M** | English | 137 MB | Fast, writes punctuation. A good first choice for English. |
 | **Canary 180M Flash** | English, German, French, Spanish | 208 MB | Needs to know the language: pick it in [Dictation languages](Dictation-languages). With *Detect automatically* it assumes English. |
-| **Fluid Speech Pro** | 25 European languages | 729 MB | The most accurate model for Europe: about a fifth fewer mistakes than Parakeet Ultra, and only slightly slower on a phone. Now and then it writes a number out in words. |
+| **Fluid Speech Pro** | 25 European languages | 729 MB | The most accurate model for most of Europe: about a fifth fewer mistakes than Parakeet Ultra, and only slightly slower on a phone. Now and then it writes a number out in words. |
 | **Parakeet Ultra** | 25 European languages | 671 MB | Strong all-rounder for Europe, a little smaller and faster. |
+| **Cohere Transcribe 2 Nano** | English, German, French, Spanish, Italian, Portuguese, Dutch, Japanese, Korean, Vietnamese | 480 MB | The most accurate offline model for English, German, Japanese, Korean and Vietnamese, and faster than Fluid Speech Pro. Leaves out "um", "uh" and stutters. Needs to know the language: pick it in [Dictation languages](Dictation-languages). With *Detect automatically* it assumes English. |
 | **FastConformer German** | German | 137 MB | Small and quick; punctuation limited to `. , ?`. |
-| **SenseVoice Small** | Chinese, Cantonese, English, Japanese, Korean | 240 MB | The best offline choice for Chinese, Japanese and Korean. |
+| **SenseVoice Small** | Chinese, Cantonese, English, Japanese, Korean | 240 MB | The best offline choice for Chinese and Cantonese, and smaller than Cohere Transcribe 2 Nano for Japanese and Korean. |
 | **Dolphin Base** | 40 Asian and Eastern languages | 105 MB | Not for English. |
 | **GigaAM v4** | Russian, English | 247 MB | The best offline choice for Russian: a quarter fewer mistakes than GigaAM v3, which it replaces. Writes punctuation and capitals in both languages. If you have GigaAM v3, it keeps working; download v4 and delete v3 when you like. |
 | **Parakeet German (primeline)** | German | 671 MB | A German fine-tune of Parakeet. |

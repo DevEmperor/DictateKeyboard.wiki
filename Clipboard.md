@@ -15,7 +15,7 @@ With the history on:
 - Your clips are grouped into **Recent** (the last five minutes), **Other** and **Pinned**. Tabs at the top jump between the groups.
 - **Tap** a clip to paste it. **Long-press** it to **pin**, **delete** or **paste** it.
 - The magnifier **searches** your clips, the filter shows only **text**, **images** or **videos**, and the sweep icon clears the history (pinned items stay).
-- Copied images and videos are kept too, and can be pasted into apps that accept them.
+- Copied images and videos are kept too, and can be pasted into apps that accept them. Some apps take no images from a keyboard: Chrome and the browsers built on it, for example. When you tap an image there, Dictate puts it on the clipboard instead and says *Copied — long-press to paste*. Long-press the text field and choose **Paste**. This needs the system clipboard: with **Use internal clipboard** on and nothing synced to the system, it doesn't work.
 
 The clipboard history keeps working in incognito mode.
 

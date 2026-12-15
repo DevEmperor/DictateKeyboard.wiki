@@ -167,6 +167,14 @@ The app rebuilt its text field or refused the text. Dictate checks whether the t
 
 Samsung shows that message whenever an app copies something, and it can't be switched off. Dictate only copies as a last resort, unless **Copy every dictation to clipboard** is on in the floating button settings. Turn it off.
 
+### The button doesn't appear in any app
+
+Open the floating button settings and look at the **Accessibility service** row.
+
+- *Not enabled yet*: the service is off. Android switches it off when Dictate is force-stopped, by **Force stop** in the app info or by a cleaner app. Tap the row and switch it on again.
+- *On, but not running*: the switch is on, but Android doesn't run the service. This happens while an automation tool is connected, and on some phones when the system keeps Dictate from starting in the background. Tap the row and switch **Dictate floating button** off and on again. If it keeps happening, set Dictate's battery usage to **Unrestricted** and allow it to start automatically, if your phone has such a setting.
+- *Enabled*: the service runs. Check **When to show** and **App visibility**, and that you tapped into a text field.
+
 ### The button appears although no keyboard is open
 
 The app has selected a text field (Gmail's inbox search, for example). Set **When to show** to **Only while a keyboard is open**. See [Floating button](Floating-button#settings).

@@ -97,4 +97,4 @@ When you enable it, Android warns that the service could have **full control** o
 - A recording keeps running when you switch apps. If the screen turns off during a recording, it is stopped and kept, and offered the next time you open the Dictate keyboard.
 - If a dictation fails, a short message appears; when the recording was kept, the next tap sends it again.
 - If the button doesn't appear in an app, try **When to show → As soon as a text field is selected**, and check **App visibility**.
-- After an update, if the button stops appearing, switch the accessibility service off and on again.
+- If the button no longer appears anywhere and the **Accessibility service** row says *On, but not running*, Android isn't running the service although it is switched on. Switch it off and on again. See [the FAQ](FAQ-and-troubleshooting#the-button-doesnt-appear-in-any-app).

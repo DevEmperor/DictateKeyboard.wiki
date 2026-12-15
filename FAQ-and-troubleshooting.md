@@ -209,7 +209,7 @@ Android hides on-screen keyboards while a hardware keyboard is connected. Turn o
 
 ### Enter in a terminal app makes a new line instead of running the command
 
-Long-press **Enter** and choose **↵**: it sends a real Enter key press. See [Utilities](Utilities#enter-as-a-real-key-press).
+Long-press **Enter** and choose **↵**: it sends a real Enter key press. To make every Enter do that, turn on **Settings → Keyboard → Enter as a key press**. See [Utilities](Utilities#enter-as-a-real-key-press).
 
 ### Caps lock stays on when I switch apps
 

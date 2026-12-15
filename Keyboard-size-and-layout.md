@@ -43,6 +43,7 @@ The size is saved **per language**, so a language with an extra row (Hindi, for 
 | **Accents include symbol popups** | off | Holding a letter also offers its hint symbol. |
 | **Long key press delay** | 300 ms | How long you hold before the long-press popup opens (100 to 700 ms). |
 | **Space bar returns to letters** | on | On the symbol pages, the space bar takes you back to the letters. |
+| **Enter as a key press** | off | Enter runs the line in terminal apps instead of starting a new one; long-press Enter for a line break. See [Utilities](Utilities#enter-as-a-real-key-press). |
 
 <img src="images/keyboard/gap-dialog.png" width="300" alt="Gap between keys">
 

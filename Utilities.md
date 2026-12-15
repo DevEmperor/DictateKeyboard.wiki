@@ -56,3 +56,5 @@ To stop names from being autocorrected, add them to your dictionary: **Settings 
 ## Enter as a real key press
 
 Long-press the **Enter** key for more options. One of them, **↵**, sends a real Enter key press instead of a line break. This helps in terminal apps where a normal Enter only starts a new line instead of running the command.
+
+If you mostly type in a terminal, turn on **Settings → Keyboard → Enter as a key press**. A normal Enter then sends the key press wherever it would otherwise type a line break, also when [auto-enter](Dictation-basics) sends a dictation. Fields with their own action (send, search, go) keep it. The long-press option swaps roles and shows a wrapping-line icon: it now types the line break, for example for a prompt over several lines. In apps that send messages on a hardware keyboard's Enter, Enter then sends as well.

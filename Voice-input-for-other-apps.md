@@ -41,5 +41,6 @@ It listens until three seconds after you stop speaking, gives up after eight sec
 
 - All three paths use your Dictate settings: provider and model, active language, auto-formatting and automatic prompts. They always record first and transcribe at the end (no real-time, no long-form).
 - While one of them is listening, the floating button hides.
+- While the Dictate keyboard or the floating button is dictating, a request from another app is refused at once with "recognizer busy" (error 8). Your own dictation goes on.
 - Dictate voice input (path 1) keeps password and PIN fields out of History. With the system speech recognizer (path 3), the calling app doesn't say what kind of field it is, so those dictations are always recorded in History (if History is on).
 - On phones whose system languages don't include English, keyboards might not find Dictate voice input in older versions of Dictate. Adding English as a second system language works around it.

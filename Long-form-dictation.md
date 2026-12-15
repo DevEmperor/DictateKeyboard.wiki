@@ -34,7 +34,11 @@ The **bin** ends the recording but keeps everything already cut; only the curren
 - In **Next button** mode a part grows until you tap Next. On very long dictations, tap Next at natural breaks.
 - Each part is transcribed with the end of the previous text as context, so sentences continue naturally.
 - A part with no speech is skipped. **Speed up audio** applies to each part; **Trim long pauses** does not apply.
-- If a part fails twice, it leaves a gap. With audio kept in [History](History-and-statistics), you can still listen to it.
+- **On a bad connection** nothing is lost, even with *Keep audio* off:
+  - If a part fails twice, the parts that came through are inserted, and **Text incomplete, recording in History** appears. The [History](History-and-statistics) keeps the whole recording; **↻** there transcribes all of it again.
+  - If nothing came through at all, the dictation ends like any failed one: **↻ Try again** sends the whole recording again, and it is also in the History.
+  - Tapping stop while parts are still being transcribed keeps the recording the same way. If none had arrived yet, **Stopped, recording kept** offers **↻**.
+  - Setting **On-device (offline)** as the [fallback](Transcription-providers#choosing-the-transcription-provider-and-a-fallback) lets the phone transcribe the parts the provider can't take.
 - While long-form is on, **Hold to record** is not available: holding the idle microphone picks an audio file instead.
 - Long-form is not used for [real-time](Realtime-and-live-preview) dictations, the [live prompt](Rewording-and-prompts#the-live-prompt) and system voice input.
 - Closing the keyboard or turning off the screen during a long-form dictation finishes it as if you had tapped stop.

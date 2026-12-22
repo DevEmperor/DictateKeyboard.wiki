@@ -6,7 +6,8 @@ The on-device engine transcribes on your phone. No audio leaves the device, no A
 
 1. Open **Settings → Dictate → AI providers → On-device (offline)**.
 2. Tap the download icon next to a model. The download continues in the background, even if you leave the app.
-3. Tap **OK**. Then pick **On-device (offline)** under **Transcription**, or as the **Fallback** (see [Transcription providers](Transcription-providers#choosing-the-transcription-provider-and-a-fallback)).
+3. Tap **OK**. If no other provider is set up yet, Dictate transcribes on-device as soon as the model has arrived, and you're done.
+4. If you already use another provider, Dictate keeps it. To switch, pick **On-device (offline)** under **Transcription**, or as the **Fallback** (see [Transcription providers](Transcription-providers#choosing-the-transcription-provider-and-a-fallback)).
 
 A freshly downloaded model is selected automatically. You can keep one normal model and one **live** model selected at the same time.
 

@@ -30,7 +30,7 @@ Everything else works as usual: prompts, history, the floating button, long-form
 ## Privacy
 
 - Your recordings and texts are passed straight through and never written to disk.
-- Only numbers are kept: which account, when, how long, and whether it worked.
+- Only numbers are kept: which account, when, how long, with which model, what it cost and whether it worked.
 - There is no name, no email address and no Google account behind a credit account, only a random ID.
 - Payment is handled by Google; Dictate never sees your payment details.
 - The server is open source, in the [`cloud/`](https://github.com/DevEmperor/DictateKeyboard/tree/main/cloud) folder of the app's repository. [`meter.ts`](https://github.com/DevEmperor/DictateKeyboard/blob/main/cloud/src/meter.ts) is the part that records a dictation, so you can check for yourself that it writes numbers only.

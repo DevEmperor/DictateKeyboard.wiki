@@ -41,7 +41,7 @@ You can also switch the transcription provider from the keyboard: the Smartbar a
 - **Transcription**, **Rewording**, **Real-time transcription**: what the provider can do.
 - **EU**: providers that keep data in the EU by default (Mistral AI, Scaleway, OVHcloud) or offer an EU region (OpenRouter, Soniox).
 
-At the bottom, **Add your own server** connects any OpenAI-compatible endpoint, for example a speech server on your own computer.
+At the bottom, **Add your own server** connects any OpenAI-compatible endpoint, for example a speech server on your own computer. See [Your own server](#your-own-server).
 
 ## The provider settings
 
@@ -98,6 +98,24 @@ About **Reasoning effort**: it sits with the provider because every model names 
 | **On-device (offline)** | ✓ | with live models | – | See [On-device transcription](On-device-transcription). |
 
 Custom words reach every online provider, as a hint or as a list of terms; Deepgram, AssemblyAI and ElevenLabs charge a little extra for them. The on-device engine ignores them. See [Custom words & mappings](Custom-words-and-mappings).
+
+## Your own server
+
+Dictate speaks the plain OpenAI API, so any server that does the same can do the transcribing or rewording: [Speaches](https://github.com/speaches-ai/speaches), faster-whisper-server, the server that comes with `whisper.cpp`, vLLM, or one you wrote yourself.
+
+1. Open **Settings → AI providers → Add your own server**.
+2. **Base URL**: the address of the server including the trailing `/v1/`, for example `http://192.168.1.20:8000/v1/`. Dictate appends `audio/transcriptions` and `chat/completions` to it. Plain `http://` is fine in your own network.
+3. **API key**: leave it empty if the server doesn't ask for one. No `Authorization` header is sent then.
+4. **Transcription model**: pick one from the server's `/v1/models`, or type the model id by hand if the server has no such list.
+5. Choose the server for transcription, for rewording, or for both.
+
+Good to know:
+
+- `localhost` means the phone, not the computer the server runs on. Use the computer's address in your network.
+- If the server also speaks the OpenAI *realtime* protocol under `/v1/realtime`, switch on **Real-time streaming** in the same editor to see the text while you speak.
+- If the server sleeps between jobs or unloads its model, switch on **Wake up early**. Dictate then sends an empty `/models` request as soon as it knows it will need the server, so it can start up while you are still talking.
+- **Ollama** has no transcription endpoint, so it can only reword. Run a speech server next to it, or transcribe [on the phone](On-device-transcription).
+- A second provider as **fallback** takes over when the server can't be reached, for example when you are not at home.
 
 ## Network settings
 

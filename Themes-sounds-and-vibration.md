@@ -6,7 +6,7 @@
 
 | Setting | Default | What it does |
 |---|---|---|
-| **High contrast** | off | Switches to themes with outlined keys and strong contrast for every label. Turning it off brings back your previous themes. |
+| **High contrast** | off | Switches to themes with outlined keys and a contrast of at least 7:1 for every label, icon and hint. Turning it off brings back your previous themes. |
 | **Theme mode** | Follow system | **Always day**, **Always night**, **Follow system** (Android's dark mode), or **Follow time** (with a sunrise and sunset time). |
 | **Day theme** / **Night theme** | Dictate Day / Dictate Night | The theme for each mode. Any theme can be used for either. |
 | **Accent color (Material You)** | Dictate blue | Colours the Enter key, the dictation button and highlights. The *Material You* themes build their whole palette from it. |
